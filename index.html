@@ -10,31 +10,45 @@
 
 </head>
 
+
 <body>
-    <img class="logo" src="./assets/logo 1.png" alt="vladqueconvertedinheiro">
+    <label class="labelimg">
+        <img class="brb" src="./assets/Real2,.png" alt="logo-dobr">
+        <img class="dolad" src="./assets/Dolar2,.png" alt="logo-dolar">
+        <img class="euroe" src="./assets/Euro2, png.png" alt="logo-euro">
+
+    </label>
+    <label class="txt-G">
+        <p class="txt-b"><b>BRL R$ 1,00</b></p>
+        <p class="txt-d"><b>USD R$ 5,67</b></p>
+        <p class="txt-e"><b>EUR R$ 6,06</b></p>
+    </label>
     <main>
-        <label>
+        <label class="label_fundo">
             converter <b>de</b>
-            <select>
-                <option>R$ Real brasileiro</option>
+            <select class="currency-from">
+                <option value="real">R$ Real brasileiro</option>
+                <option value="dolar">US$ Dólar americano</option>
             </select>
         </label>
 
-        <label>
+        <label class="label_fundo">
             converter <b>para</b>
             <select class="currency-select">
                 <option value="dolar">US$ Dólar americano</option>
                 <option value="euro">€ Euro</option>
+                <option value="bitcoin">₿ Bitcoin</option>
+                <option value="real">R$ Real brasileiro </option>
             </select>
         </label>
-        <label>
+        <label class="label_fundo">
             Valor
             <input class="input-currency" placeholder="R$ 10.000,00">
         </label>
         <button class="convert-button">Converter</button>
         <section>
             <div class="currency-box">
-                <img src="./assets/brasil 2.png" alt="moeda-a-converter">
+                <img class="currency-from-img" src="./assets/brasil 2.png" alt="moeda-a-converter">
                 <p class="currency">Real</p>
                 <p class="currency-value-to-convert">R$ 0,00</p>
             </div>
