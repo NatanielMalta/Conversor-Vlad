@@ -7,21 +7,50 @@
 
 body {
   background-color: rgba(119, 0, 0, 0.884);
+  background-image: url(./assets/background-conversor-vlad.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  width: 100%;
 }
-
-.logo {
-  width: 300px;
-  display: block;
-  margin: 2px auto;
+.brb,
+.dolad,
+.euroe {
+  width: 13%;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(223, 214, 133, 0.938);
 }
-
+.labelimg {
+  position: absolute;
+  top: 61%;
+  left: 54.1%;
+  color: #15ff00;
+  display: flex;
+  flex-direction: column;
+}
+.txt-b,
+.txt-d,
+.txt-e {
+  width: 37%;
+  background: #e0cccc;
+  margin: 80px;
+  color: #ff0000;
+  box-shadow: 0 4px 12px rgba(223, 214, 133, 0.938);
+}
+.txt-G {
+  position: absolute;
+  margin: 10px;
+  top: 61%;
+  left: 49.5%;
+}
 main {
   width: 375px;
-  background: #ffffff;
   border-radius: 20px;
-  margin: 0 auto;
+  position: relative;
+  top: 196px;
+  left: 35%;
   padding: 44px 24px 23px;
-  margin: 0 auto 40px;
 }
 
 label {
@@ -32,7 +61,7 @@ label {
 
 select,
 input {
-  background: #ffffff;
+  background: #ebfac3;
   border: 1px solid;
   border-radius: 4px;
   height: 48px;
@@ -45,12 +74,12 @@ input {
   cursor: pointer;
 }
 button {
-  background: #772fd3;
+  background: #ff0000;
   border-radius: 5px;
   width: 100%;
   border: none;
   height: 48px;
-  color: #ffffff;
+  color: #dff0b2;
   font-size: 18px;
   font-weight: 700;
   cursor: pointer;
@@ -63,15 +92,21 @@ button:active {
   opacity: 1;
 }
 
+.label_fundo {
+  background: #ccdaa8;
+  opacity: 2;
+}
+
 section {
-  border: 1px solid #772fd3;
+  border: 5px solid #ff0000;
   border-radius: 20px;
+  background: #dff0b2;
   margin-top: 36px;
   padding: 12px;
-
   display: flex;
   flex-direction: column;
   align-items: center;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.938);
 }
 
 .arrow-img {
